@@ -2,10 +2,10 @@
   "strategy_name": "fibbo",
   "params": {
     "roi": {
-      "0": 0.055,
-      "2": 0.011,
-      "11": 0.005,
-      "20": 0
+      "0": 0.298,
+      "115": 0.144,
+      "280": 0.055,
+      "507": 0
     },
     "stoploss": {
       "stoploss": -0.136
@@ -39,10 +39,10 @@
       "sell_stoch_osc": 85
     },
     "protection": {
-      "cooldown_lookback": 4,
-      "low_profit_trade_limit": 8,
-      "max_drawdown_trade_limit": 9,
-      "stop_duration": 119,
+      "cooldown_lookback": 1,
+      "low_profit_trade_limit": 0,
+      "max_drawdown_trade_limit": 6,
+      "stop_duration": 98,
       "trade_limit": 4,
       "use_low_profit": true,
       "use_max_drawdown_protection": false,
@@ -50,5 +50,5 @@
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2025-06-19 16:41:48.425235+00:00"
+  "export_time": "2025-06-22 07:03:42.236227+00:00"
 }
